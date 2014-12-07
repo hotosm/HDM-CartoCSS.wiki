@@ -2,7 +2,7 @@
 
 Only Kosmtik dependency is [NodeJS](http://nodejs.org/).
 
-### Install on Linux
+### Install NodeJS on Linux
 
 Follow the instructions in the
 [NodeJS wiki](https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager#debian-and-ubuntu-based-linux-distributions).
