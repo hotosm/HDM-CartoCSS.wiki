@@ -1,3 +1,9 @@
+## Local configuration
+
+Suggestion is to use [cartocc](https://github.com/yohanboniface/CartoCC) for managing the local config (like db credentials, path to shp...). Have a look at the `cartocc.json.sample` file to quick start
+
+## Step by step
+
 1. Clone this dir: `git clone https://github.com/hotosm.HDM-CartoCSS.git`
 
 1. Symlink it in your MapBox/project directory with the name `hdm`:
