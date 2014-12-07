@@ -46,5 +46,5 @@ example, for Burundi, we use http://download.openstreetmap.fr/extracts/africa/bu
 
 ## Import 
 ```
-osm2pgsql -G -U ybon -d hdm path/to/file-latest.osm.pbf --hstore --create
+osm2pgsql -G -U {youruser} -d hdm path/to/file-latest.osm.pbf --hstore --create
 ```
