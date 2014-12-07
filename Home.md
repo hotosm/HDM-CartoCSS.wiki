@@ -1,3 +1,3 @@
 # Install
 
-- workflow with [Tilemill](Tilemill)
+- workflow with [Tilemill](Use-with-Tilemill)
