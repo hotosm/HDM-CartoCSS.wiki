@@ -1,5 +1,5 @@
 # Install
 
 - [Importing data](Importing-data)
-- [Download DEM data](Download-DEM)
+- [Download DEM](Download-DEM)
 - workflow with [Tilemill](Use-with-Tilemill)
