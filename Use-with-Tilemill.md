@@ -4,7 +4,7 @@ Suggestion is to use [cartocc](https://github.com/yohanboniface/CartoCC) for man
 
 ## Step by step
 
-1. Clone this dir: `git clone https://github.com/hotosm.HDM-CartoCSS.git`
+1. Clone this dir: `git clone https://github.com/hotosm/HDM-CartoCSS.git`
 
 1. Symlink it in your MapBox/project directory with the name `hdm`:
 
