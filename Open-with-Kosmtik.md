@@ -43,6 +43,7 @@ exports.LocalConfig = function (localizer, project) {
     });
 };
 ```
+You will need to review the file for any hard-coded paths, especially contour and hillshade files.
 See [Kosmtik local configuration](https://github.com/kosmtik/kosmtik#local-config)
 for more details if needed.
 
