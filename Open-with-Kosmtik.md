@@ -52,6 +52,12 @@ for more details if needed.
 
 Follow the instruction [here](Importing-data)
 
+If you don't want DEM, you can add those lines in your localconfig.js file:
+
+    localizer.where('Layer').if({id: 'hillshade'}).then({'active': false});
+    localizer.where('Layer').if({id: 'contour_line'}).then({'active': false});
+
+
 ## Download and preprocess DEM
 
 Follow the instruction [here](Download-DEM)
