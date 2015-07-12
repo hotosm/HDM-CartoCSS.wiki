@@ -1,7 +1,8 @@
 ## Dependencies
 
 You need osm2pgsql, PostgreSQL and PostGIS installed.
-Install scripts also need: bash, wget, unzip, gdal, shapeindex (in mapnik-utils)
+
+*Install scripts also need: bash, wget, unzip, gdal, shapeindex (in mapnik-utils)*
 
 ### Install on Ubuntu 14.04
 
