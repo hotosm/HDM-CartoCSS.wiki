@@ -1,4 +1,4 @@
-*See [Kosmtik](Open-With-Kosmtik), if you want to use the style without DEM*.
+*See [Kosmtik](Open-With-Kosmtik#download-and-preprocess-dem), if you want to use the style without DEM*.
 
 1. get the needed tiles from [CGIAR](http://srtm.csi.cgiar.org/SELECTION/inputCoord.asp);
    for example for Burundi we need 42/12, 42/13, 43/12 and 43/13
