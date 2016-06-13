@@ -28,7 +28,7 @@ git clone https://github.com/hotosm/HDM-CartoCSS.git
 ```
 
 ## Local config
-We need to override some of the project configs to match our working
+We need to override some of the project's configurations to match our working
 environment, for example for the database credentials. For this, create a 
 `localconfig.js` file in the root of the hdm project, with this content (adapt
 it to your needs):
@@ -43,7 +43,7 @@ exports.LocalConfig = function (localizer, project) {
     });
 };
 ```
-You will need to review the file for any hard-coded paths, especially contour and hillshade files.
+You will need to configure your localconfig for any hard-coded paths, especially contour and hillshade files.
 See [Kosmtik local configuration](https://github.com/kosmtik/kosmtik#local-config)
 for more details if needed.
 
@@ -66,7 +66,7 @@ If you don't want DEM, you can add those lines in your localconfig.js file:
 From the root of your kosmtik instance, run:
 
 ```
-node index.js serve path/to/hdm/project.mml
+node index.js serve path/to/hdm/project.yml
 ```
 
 Then browse to http://localhost:6789
@@ -84,3 +84,5 @@ Export a MBTiles file:
 ```
 node index.js export path/to/hdm/project.yml --format mbtiles --output path/to/output.mbtiles --minZoom 10 --maxZoom 14
 ```
+
+
