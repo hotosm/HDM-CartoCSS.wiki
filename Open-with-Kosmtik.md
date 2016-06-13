@@ -43,9 +43,9 @@ exports.LocalConfig = function (localizer, project) {
     });
 };
 ```
-You will need to configure your localconfig for any hard-coded paths, especially contour and hillshade files.
+You will need to configure your Local Config file for any hard-coded paths, especially contour and hillshade files.
 See [Kosmtik local configuration](https://github.com/kosmtik/kosmtik#local-config)
-for more details if needed.
+for an example localconfig.js 
 
 
 ## Create a database and import the data
