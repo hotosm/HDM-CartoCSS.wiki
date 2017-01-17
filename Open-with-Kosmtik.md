@@ -58,8 +58,8 @@ Follow the instruction [here](Download-DEM)
 
 If you don't want DEM, you can add those lines in your localconfig.js file:
 
-    localizer.where('Layer').if({id: 'hillshade'}).then({'active': false});
-    localizer.where('Layer').if({id: 'contour_line'}).then({'active': false});
+    localizer.where('Layer').if({id: 'hillshade'}).then({'status': 'off'});
+    localizer.where('Layer').if({id: 'contour_line'}).then({'status': 'off'});
 
 ## Open the map on Kosmtik
 
