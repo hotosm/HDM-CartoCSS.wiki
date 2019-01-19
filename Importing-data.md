@@ -47,7 +47,8 @@ You need to download the `.osm.pbf` file of the area you want. For
 example, for Burundi, we use http://download.openstreetmap.fr/extracts/africa/burundi.osm.pbf
 
 
-## Import 
+## Import 
+
 ```
 osm2pgsql -G -U {youruser} -d hdm path/to/file-latest.osm.pbf --hstore --create
 ```
