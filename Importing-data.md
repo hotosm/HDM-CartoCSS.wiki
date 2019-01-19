@@ -16,7 +16,8 @@ sudo apt install postgresql-client-9.3 postgresql-9.3-postgis-2.1 osm2pgsql
 sudo apt install postgresql-client-9.4 postgresql-9.4-postgis-2.1 osm2pgsql
 ```
 
-## Database setup
+## Database setup
+
 If you don't have a user yet, create one:
 ```
 sudo -u postgres createuser {youruser}
