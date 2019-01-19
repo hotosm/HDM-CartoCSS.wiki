@@ -16,6 +16,14 @@ sudo apt install postgresql-client-9.3 postgresql-9.3-postgis-2.1 osm2pgsql
 sudo apt install postgresql-client-9.4 postgresql-9.4-postgis-2.1 osm2pgsql
 ```
 
+### Install on Fedora 28
+
+```
+sudo dnf install osm2pgsql postgresql-contrib postgis gdal mapnik-utils
+sudo postgresql-setup --initdb
+sudo systemctl start postgresql.service
+```
+
 ## Database setup
 
 If you don't have a user yet, create one:
