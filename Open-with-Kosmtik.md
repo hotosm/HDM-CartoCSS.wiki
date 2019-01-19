@@ -1,4 +1,4 @@
-## Dependencies
+## Dependencies
 
 Only Kosmtik dependency is [NodeJS](http://nodejs.org/).
 
@@ -7,11 +7,11 @@ Only Kosmtik dependency is [NodeJS](http://nodejs.org/).
 Follow the instructions in the
 [NodeJS wiki](https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager#debian-and-ubuntu-based-linux-distributions).
 
-## Install Kosmtik
+## Install Kosmtik
 
 Install instructions are available on the [Github README](https://github.com/kosmtik/kosmtik#install).
 
-## Install Kosmtik plugins
+## Install Kosmtik plugins
 
 Once in the kosmtik root, run:
 
@@ -21,13 +21,14 @@ node index.js plugins --install kosmtik-mbtiles-export
 node index.js plugins --install kosmtik-fetch-remote
 ```
 
-## Clone the project
+## Clone the project
 
 ```
 git clone https://github.com/hotosm/HDM-CartoCSS.git
 ```
 
-## Local config
+## Local config
+
 We need to override some of the project's configurations to match our working
 environment, for example for the database credentials. For this, create a 
 `localconfig.js` file in the root of the hdm project, with this content (adapt
